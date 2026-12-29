@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "crates/rustany-core",
+    "crates/rustany-diagram",
+    "crates/rustany-builder",
+    "crates/rustany-ui",
+]
+resolver = "2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,10 @@
+[package]
+name = "rustany-ui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27"
+rustany-core = { path = "../rustany-core" }
+rustany-diagram = { path = "../rustany-diagram" }
+tokio = { version = "1.37", features = ["full"] }

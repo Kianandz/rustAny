@@ -1,0 +1,10 @@
+[package]
+name = "rustany-builder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rustany-core = { path = "../rustany-core" }
+tokio = { version = "1.37", features = ["full"] }
+thiserror = "1.0"
+log = "0.4"
